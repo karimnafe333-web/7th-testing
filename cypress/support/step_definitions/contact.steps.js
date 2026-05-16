@@ -33,9 +33,6 @@ contactpage.writeMessage();
 When('I write a short message',() =>{
     contactpage.shortMessage();
 });
-When('I attach a file',() =>{
-    contactpage.attachFile();
-});
 When('I click on submit button',() =>{
     contactpage.clickSubmit();
 });     
